@@ -1,5 +1,5 @@
 const root = self.registration.scope
-const prefix = 'last-line@' + root + '#', key = prefix + 'd42608a1a899584c'
+const prefix = 'last-line@' + root + '#', key = prefix + 'c2abc25bcda0f2c6'
 const urlFor = path => new URL(path, root).href
 const home = urlFor('index.html')
 const core = ["icon-180.png","icon-192.png","icon-512.png","manifest.webmanifest","index.html"].map(urlFor)
