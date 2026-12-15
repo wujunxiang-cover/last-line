@@ -1,9 +1,9 @@
 const root = self.registration.scope
-const prefix = 'last-line@' + root + '#', key = prefix + 'c90815d5574c2b97'
+const prefix = 'last-line@' + root + '#', key = prefix + '31e8079056a3d948'
 const urlFor = path => new URL(path, root).href
 const home = urlFor('index.html')
 const core = ["icon-180.png","icon-192.png","icon-512.png","manifest.webmanifest","index.html"].map(urlFor)
-const textures = ["./atlas-e79def95f8480337.png","./frostGround-85dd8452fc1f9981.jpg","./paving-0d44b230b5fe07b9.jpg","./portGround-c8422a58c991bdc1.jpg","./street-f60a965c668afcca.jpg"].map(urlFor)
+const textures = ["./atlas-e6afa63974c2fc82.png","./frostGround-85dd8452fc1f9981.jpg","./paving-0d44b230b5fe07b9.jpg","./portGround-c8422a58c991bdc1.jpg","./street-f60a965c668afcca.jpg"].map(urlFor)
 // The small application contains its own playable images. A missing HD sheet
 // must never break offline installation, or activation over the old app.
 self.addEventListener('install', e => e.waitUntil((async () => {
